@@ -1,0 +1,6 @@
+Validátor: W3C Nu Html Checker, režim CSS (vnu.jar --css), 27.12.2026
+
+css/tokens.css: 0 chýb
+css/app.css: 0 chýb
+css/help.css: 0 chýb
+css/print.css: 0 chýb

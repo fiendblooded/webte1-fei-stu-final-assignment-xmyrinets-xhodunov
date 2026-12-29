@@ -1,0 +1,8 @@
+Validátor: W3C Nu Html Checker (vnu.jar 26.12.22 (fa7043e)), 27.12.2026
+Statické súbory aj DOM vygenerovaný JavaScriptom (domov, hra, návod), uložený z Chrome.
+
+index.html: The document validates according to the specified schema(s).
+navod.html: The document validates according to the specified schema(s).
+vykreslená stránka (home): The document validates according to the specified schema(s).
+vykreslená stránka (play): The document validates according to the specified schema(s).
+vykreslená stránka (navod): The document validates according to the specified schema(s).
