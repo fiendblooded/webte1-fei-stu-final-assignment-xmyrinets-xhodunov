@@ -1,0 +1,210 @@
+{
+  "version": 1,
+  "format": {
+    "category": "id kategórie zo zoznamu categories (numeric, roman, logic)",
+    "layout": "glyph = výraz zo znakov (číslice, + - × = < >, rímske I V X, medzera = prázdna bunka); free = zápalky v mriežke (grid)",
+    "mode": "move = presuň najviac moves zápaliek, remove = odober presne moves zápaliek",
+    "start": "glyph: reťazec; free: zoznam id slotov mriežky",
+    "solutions": "zoznam všetkých riešení (glyph: reťazce rovnakej dĺžky ako start; free: zoznamy id slotov)",
+    "grid": "iba free: square (cols, rows), tri (size), lines (x, y, step) alebo diag (cols, rows)",
+    "rule": "iba free, nepovinné: squares/triangles s počtom count (a veľkosťou size); hra potom uzná každé správne riešenie",
+    "decor": "iba free, nepovinné: ozdoby na doske, napr. čerešňa",
+    "rotationStep": "krok otáčania zápalky v stupňoch",
+    "goal/hint": "text úlohy a nápovedy v slovenčine (sk) a angličtine (en)"
+  },
+  "categories": [
+    { "id": "numeric", "accent": "red" },
+    { "id": "roman", "accent": "blue" },
+    { "id": "logic", "accent": "yellow" }
+  ],
+  "puzzles": [
+    {
+      "id": "num-01", "category": "numeric", "layout": "glyph", "mode": "move", "moves": 1, "rotationStep": 45,
+      "start": "6+4=4",
+      "solutions": ["0+4=4", "8-4=4"],
+      "goal": { "sk": "Presuň 1 zápalku tak, aby platila rovnosť.", "en": "Move 1 match to make the equation true." },
+      "hint": { "sk": "Ľavá strana je príliš veľká. Zmeň prvú číslicu, alebo znamienko. Úloha má dve riešenia.", "en": "The left side is too big. Change the first digit or the sign. There are two solutions." }
+    },
+    {
+      "id": "num-02", "category": "numeric", "layout": "glyph", "mode": "move", "moves": 1, "rotationStep": 45,
+      "start": "5+7=2",
+      "solutions": ["9-7=2"],
+      "goal": { "sk": "Presuň 1 zápalku tak, aby platila rovnosť.", "en": "Move 1 match to make the equation true." },
+      "hint": { "sk": "Výsledok 2 nechaj tak. Zo sčítania sprav odčítanie a zápalku použi na prvej číslici.", "en": "Keep the 2. Turn the addition into a subtraction and reuse that match on the first digit." }
+    },
+    {
+      "id": "num-03", "category": "numeric", "layout": "glyph", "mode": "move", "moves": 1, "rotationStep": 45,
+      "start": "9-3=8",
+      "solutions": ["5+3=8", "9-9=0"],
+      "goal": { "sk": "Presuň 1 zápalku tak, aby platila rovnosť.", "en": "Move 1 match to make the equation true." },
+      "hint": { "sk": "Mínus sa zmení na plus, keď naň krížom položíš zvislú zápalku. Ide to aj inak, dve riešenia.", "en": "A minus becomes a plus when you lay an upright match across it. There is another way too: two solutions." }
+    },
+    {
+      "id": "num-04", "category": "numeric", "layout": "glyph", "mode": "move", "moves": 1, "rotationStep": 45,
+      "start": "7+1=0",
+      "solutions": ["7-7=0"],
+      "goal": { "sk": "Presuň 1 zápalku tak, aby platila rovnosť.", "en": "Move 1 match to make the equation true." },
+      "hint": { "sk": "Výsledok 0 dostaneš, keď od čísla odčítaš to isté číslo.", "en": "You get 0 when you subtract a number from itself." }
+    },
+    {
+      "id": "num-05", "category": "numeric", "layout": "glyph", "mode": "move", "moves": 1, "rotationStep": 45,
+      "start": "6<0",
+      "solutions": ["5<8", "6<9"],
+      "goal": { "sk": "Presuň 1 zápalku tak, aby platila nerovnosť.", "en": "Move 1 match to make the inequality true." },
+      "hint": { "sk": "Znak < nechaj na mieste. Pravé číslo musí byť väčšie ako ľavé.", "en": "Leave the < sign alone. The number on the right has to be bigger than the one on the left." }
+    },
+    {
+      "id": "num-06", "category": "numeric", "layout": "glyph", "mode": "move", "moves": 2, "rotationStep": 45,
+      "start": "4+2=8",
+      "solutions": ["4×2=8", "4+2<8"],
+      "goal": { "sk": "Presuň 2 zápalky tak, aby výraz platil.", "en": "Move 2 matches to make the statement true." },
+      "hint": { "sk": "Zápalky treba aj otočiť. Čísla nechaj tak a zmeň iba znamienka.", "en": "You need to rotate the matches too. Keep the digits and change only the signs." }
+    },
+    {
+      "id": "num-07", "category": "numeric", "layout": "glyph", "mode": "move", "moves": 2, "rotationStep": 45,
+      "start": "3×3=5",
+      "solutions": ["3×3>5"],
+      "goal": { "sk": "Presuň 2 zápalky tak, aby výraz platil.", "en": "Move 2 matches to make the statement true." },
+      "hint": { "sk": "3 × 3 je 9, a to sa nerovná 5. Musí to však byť rovnosť?", "en": "3 × 3 is 9, which isn't 5. Does it have to be an equation?" }
+    },
+    {
+      "id": "rom-01", "category": "roman", "layout": "glyph", "mode": "move", "moves": 1, "rotationStep": 22.5,
+      "start": "X=VIII-II",
+      "solutions": ["X-VIII=II"],
+      "goal": { "sk": "Presuň 1 zápalku tak, aby platila rovnosť.", "en": "Move 1 match to make the equation true." },
+      "hint": { "sk": "Rímske čísla nechaj tak. Pozri sa na znamienka = a −.", "en": "Leave the Roman numerals alone. Look at the = and − signs." }
+    },
+    {
+      "id": "rom-02", "category": "roman", "layout": "glyph", "mode": "move", "moves": 1, "rotationStep": 22.5,
+      "start": "VI-IV=XI",
+      "solutions": ["VI+ V=XI", "VI+IV=X "],
+      "goal": { "sk": "Presuň 1 zápalku tak, aby platila rovnosť.", "en": "Move 1 match to make the equation true." },
+      "hint": { "sk": "Zo znamienka mínus sprav plus. Zápalku I si požičaj z čísla, ktoré sa tým tiež zmení. Dve riešenia.", "en": "Turn the minus into a plus. Borrow an I from a number that changes as well. Two solutions." }
+    },
+    {
+      "id": "rom-03", "category": "roman", "layout": "glyph", "mode": "move", "moves": 1, "rotationStep": 22.5,
+      "start": "IV+V= XI",
+      "solutions": ["IV+V=IX "],
+      "goal": { "sk": "Presuň 1 zápalku tak, aby platila rovnosť.", "en": "Move 1 match to make the equation true." },
+      "hint": { "sk": "IV + V = 9. Ako sa 9 píše rímskymi číslicami?", "en": "IV + V = 9. How do you write 9 in Roman numerals?" }
+    },
+    {
+      "id": "rom-04", "category": "roman", "layout": "glyph", "mode": "move", "moves": 1, "rotationStep": 22.5,
+      "start": "V+V =XII",
+      "solutions": ["V+VI=XI "],
+      "goal": { "sk": "Presuň 1 zápalku tak, aby platila rovnosť.", "en": "Move 1 match to make the equation true." },
+      "hint": { "sk": "Výsledok je o 2 väčší ako súčet. Jedno I presuň z výsledku na ľavú stranu.", "en": "The result is 2 more than the sum. Move one I from the result to the left side." }
+    },
+    {
+      "id": "rom-05", "category": "roman", "layout": "glyph", "mode": "move", "moves": 1, "rotationStep": 22.5,
+      "start": "XI+I=X ",
+      "solutions": ["X +I=XI"],
+      "goal": { "sk": "Presuň 1 zápalku tak, aby platila rovnosť.", "en": "Move 1 match to make the equation true." },
+      "hint": { "sk": "Prázdne miesto za výsledkom tam nie je náhodou.", "en": "The empty spot after the result isn't there by accident." }
+    },
+    {
+      "id": "rom-06", "category": "roman", "layout": "glyph", "mode": "move", "moves": 1, "rotationStep": 22.5,
+      "start": "XV-IV=IX ",
+      "solutions": ["XV-IV= XI"],
+      "goal": { "sk": "Presuň 1 zápalku tak, aby platila rovnosť.", "en": "Move 1 match to make the equation true." },
+      "hint": { "sk": "15 − 4 = 11. Ľavú stranu nechaj tak a oprav iba výsledok.", "en": "15 − 4 = 11. Leave the left side and fix only the result." }
+    },
+    {
+      "id": "rom-07", "category": "roman", "layout": "glyph", "mode": "move", "moves": 2, "rotationStep": 22.5,
+      "start": "V×II=VII",
+      "solutions": ["V+II=VII", "V×II>VII"],
+      "goal": { "sk": "Presuň 2 zápalky tak, aby výraz platil.", "en": "Move 2 matches to make the statement true." },
+      "hint": { "sk": "Zmeň iba znamienka a zápalky pritom otoč. V × II je 10. Dve riešenia.", "en": "Change only the signs and rotate the matches as you go. V × II is 10. Two solutions." }
+    },
+    {
+      "id": "log-01", "category": "logic", "layout": "free", "mode": "move", "moves": 2, "rotationStep": 60,
+      "grid": { "type": "tri", "size": 3 },
+      "rule": { "type": "triangles", "count": 2 },
+      "start": ["a0.0", "a1.0", "b0.0", "b0.1", "c1.0", "c0.1"],
+      "solutions": [
+        ["a0.1", "a1.0", "b0.1", "b1.0", "c0.1", "c1.0"],
+        ["a0.0", "a0.1", "b0.0", "b0.1", "c0.0", "c0.1"],
+        ["a0.0", "a1.0", "b0.0", "b1.0", "c0.0", "c1.0"]
+      ],
+      "goal": { "sk": "Presuň 2 zápalky tak, aby vznikli 2 trojuholníky.", "en": "Move 2 matches to make 2 triangles." },
+      "hint": { "sk": "Rozdeľ veľký trojuholník na menšie. Zápalky z jedného rohu daj dovnútra. Tri riešenia.", "en": "Split the big triangle into small ones. Move the matches from one corner inside. Three solutions." }
+    },
+    {
+      "id": "log-02", "category": "logic", "layout": "free", "mode": "remove", "moves": 2, "rotationStep": 90,
+      "grid": { "type": "square", "cols": 2, "rows": 2 },
+      "rule": { "type": "squares", "count": 2 },
+      "start": ["h0.0", "h0.1", "h1.0", "h1.1", "h2.0", "h2.1", "v0.0", "v0.1", "v0.2", "v1.0", "v1.1", "v1.2"],
+      "solutions": [
+        ["h0.0", "h0.1", "h1.1", "h2.0", "h2.1", "v0.0", "v0.2", "v1.0", "v1.1", "v1.2"],
+        ["h0.0", "h0.1", "h1.1", "h2.0", "h2.1", "v0.0", "v0.1", "v0.2", "v1.0", "v1.2"],
+        ["h0.0", "h0.1", "h1.0", "h2.0", "h2.1", "v0.0", "v0.2", "v1.0", "v1.1", "v1.2"],
+        ["h0.0", "h0.1", "h1.0", "h2.0", "h2.1", "v0.0", "v0.1", "v0.2", "v1.0", "v1.2"]
+      ],
+      "goal": { "sk": "Odober 2 zápalky tak, aby ostali presne 2 štvorce a žiadna zápalka navyše.", "en": "Remove 2 matches so that exactly 2 squares remain, with no loose matches." },
+      "hint": { "sk": "Aj veľký vonkajší štvorec je štvorec.", "en": "The big outer square counts as a square too." }
+    },
+    {
+      "id": "log-03", "category": "logic", "layout": "free", "mode": "remove", "moves": 8, "rotationStep": 90,
+      "grid": { "type": "square", "cols": 3, "rows": 3 },
+      "rule": { "type": "squares", "count": 2 },
+      "start": ["h0.0", "h0.1", "h0.2", "h1.0", "h1.1", "h1.2", "h2.0", "h2.1", "h2.2", "h3.0", "h3.1", "h3.2", "v0.0", "v0.1", "v0.2", "v0.3", "v1.0", "v1.1", "v1.2", "v1.3", "v2.0", "v2.1", "v2.2", "v2.3"],
+      "solutions": [
+        ["h0.0", "h0.1", "h0.2", "h2.1", "h2.2", "h3.0", "h3.1", "h3.2", "v0.0", "v0.1", "v0.3", "v1.0", "v1.1", "v1.3", "v2.0", "v2.3"],
+        ["h0.0", "h0.1", "h0.2", "h2.0", "h2.1", "h3.0", "h3.1", "h3.2", "v0.0", "v0.2", "v0.3", "v1.0", "v1.2", "v1.3", "v2.0", "v2.3"],
+        ["h0.0", "h0.1", "h0.2", "h1.1", "h2.1", "h3.0", "h3.1", "h3.2", "v0.0", "v0.3", "v1.0", "v1.1", "v1.2", "v1.3", "v2.0", "v2.3"],
+        ["h0.0", "h0.1", "h0.2", "h1.1", "h1.2", "h3.0", "h3.1", "h3.2", "v0.0", "v0.3", "v1.0", "v1.1", "v1.3", "v2.0", "v2.1", "v2.3"],
+        ["h0.0", "h0.1", "h0.2", "h1.0", "h1.1", "h3.0", "h3.1", "h3.2", "v0.0", "v0.3", "v1.0", "v1.2", "v1.3", "v2.0", "v2.2", "v2.3"]
+      ],
+      "goal": { "sk": "Odober 8 zápaliek tak, aby ostali presne 2 štvorce.", "en": "Remove 8 matches so that exactly 2 squares remain." },
+      "hint": { "sk": "Vonkajší rám nechaj celý. Jeden štvorec bude veľký a jeden malý vnútri neho.", "en": "Keep the whole outer frame. One square will be big and one small inside it." }
+    },
+    {
+      "id": "log-04", "category": "logic", "layout": "free", "mode": "move", "moves": 3, "rotationStep": 90,
+      "grid": { "type": "square", "cols": 3, "rows": 3 },
+      "rule": { "type": "squares", "count": 3, "size": 1 },
+      "start": ["h0.0", "h0.1", "h1.0", "h1.1", "h2.0", "h2.1", "v0.0", "v0.1", "v0.2", "v1.0", "v1.1", "v1.2"],
+      "solutions": [
+        ["h0.1", "h1.0", "h1.1", "h1.2", "h2.0", "h2.2", "v0.1", "v0.2", "v1.0", "v1.1", "v1.2", "v1.3"],
+        ["h0.1", "h1.0", "h1.1", "h2.0", "h2.1", "h3.1", "v0.1", "v0.2", "v1.0", "v1.1", "v2.1", "v2.2"],
+        ["h0.0", "h1.0", "h1.1", "h2.0", "h2.1", "h3.0", "v0.0", "v0.1", "v1.1", "v1.2", "v2.0", "v2.1"],
+        ["h0.0", "h0.2", "h1.0", "h1.1", "h1.2", "h2.1", "v0.0", "v0.1", "v0.2", "v0.3", "v1.1", "v1.2"]
+      ],
+      "goal": { "sk": "Presuň 3 zápalky tak, aby vznikli 3 rovnako veľké štvorce bez zápaliek navyše.", "en": "Move 3 matches to make 3 equal squares with no loose matches." },
+      "hint": { "sk": "Štvorce sa nemusia dotýkať stranami, stačí rohom.", "en": "The squares don't have to share sides. Touching at a corner is enough." }
+    },
+    {
+      "id": "log-05", "category": "logic", "layout": "free", "mode": "move", "moves": 2, "rotationStep": 90,
+      "grid": { "type": "square", "cols": 3, "rows": 3 },
+      "rule": { "type": "squares", "count": 4, "size": 1 },
+      "start": ["h0.0", "h1.0", "h1.1", "h2.0", "h2.1", "h2.2", "h3.1", "h3.2", "v0.0", "v0.1", "v1.0", "v1.1", "v1.2", "v2.1", "v2.2", "v2.3"],
+      "solutions": [
+        ["h0.0", "h1.0", "h1.1", "h2.0", "h2.1", "h2.2", "h3.0", "h3.2", "v0.0", "v0.1", "v1.1", "v1.2", "v2.0", "v2.1", "v2.2", "v2.3"]
+      ],
+      "goal": { "sk": "Schodík z 5 štvorcov. Presuň 2 zápalky tak, aby vznikli 4 rovnaké štvorce.", "en": "A staircase of 5 squares. Move 2 matches to make 4 equal squares." },
+      "hint": { "sk": "Prostredný štvorec zanikne a na jeho mieste vznikne nový inde.", "en": "The middle square disappears and a new one appears somewhere else." }
+    },
+    {
+      "id": "log-06", "category": "logic", "layout": "free", "mode": "move", "moves": 2, "rotationStep": 90,
+      "grid": { "type": "lines", "x": [-1, 2], "y": [-0.5, 2.5], "step": 0.5 },
+      "decor": [{ "type": "cherry", "x": 0.5, "y": 0.62 }],
+      "start": ["V0_0", "V1_0", "H0_1", "V0.5_1"],
+      "solutions": [
+        ["V0_0", "H-0.5_1", "V0.5_1", "V-0.5_1"],
+        ["V1_0", "H0.5_1", "V0.5_1", "V1.5_1"]
+      ],
+      "goal": { "sk": "Presuň 2 zápalky tak, aby bola čerešňa mimo pohára. Pohár môže byť otočený.", "en": "Move 2 matches so the cherry ends up outside the glass. The glass may be turned over." },
+      "hint": { "sk": "Dno pohára posuň o pol zápalky do strany. Z nohy sa stane stena.", "en": "Slide the bottom of the glass half a match to the side. The stem becomes a wall." }
+    },
+    {
+      "id": "log-07", "category": "logic", "layout": "free", "mode": "move", "moves": 2, "rotationStep": 90,
+      "grid": { "type": "diag", "cols": 7, "rows": 4 },
+      "start": ["q2.2", "p3.1", "q3.3", "p2.2", "q4.2", "p4.2"],
+      "solutions": [
+        ["q2.2", "p3.1", "q3.3", "p2.2", "p1.1", "q1.3"],
+        ["p3.1", "q3.3", "q4.2", "p4.2", "p5.1", "q5.3"]
+      ],
+      "goal": { "sk": "Rybka pláva doľava. Presuň 2 zápalky tak, aby plávala doprava.", "en": "The fish swims left. Move 2 matches so it swims right." },
+      "hint": { "sk": "Chvost môžeš presunúť, alebo z neho môže byť nové telo. Dve riešenia.", "en": "You can move the tail, or the tail can become a new body. Two solutions." }
+    }
+  ]
+}
