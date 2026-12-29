@@ -1,0 +1,135 @@
+/* print.css: tlač návodu. Netlačí sa menu, tlačidlá ani nič z hry, iba text a obrázky. */
+
+@page {
+  margin: 16mm 14mm;
+}
+
+body {
+  background: #fff !important;
+  color: #000 !important;
+  font-size: 10.5pt;
+  line-height: 1.45;
+}
+
+.topbar,
+.skip,
+.toc,
+.lang,
+.btn,
+.icon-btn,
+#app,
+.board-wrap,
+.play,
+.play-actions,
+.sheet,
+.toast,
+dialog {
+  display: none !important;
+}
+
+.help {
+  max-width: none;
+  padding: 0;
+}
+
+.help-hero {
+  padding-bottom: 10pt;
+  border-bottom: 1.5pt solid #000;
+}
+
+.help-hero::after,
+.help-sec h2::before {
+  display: none;
+}
+
+.help-hero h1 {
+  font-size: 26pt;
+  font-stretch: 110%;
+}
+
+.help-lead,
+.help-sec p,
+.help-sec li,
+.help-sec dd {
+  color: #000 !important;
+}
+
+.tag {
+  background: none !important;
+  color: #000 !important;
+  border: 1pt solid #000;
+  clip-path: none;
+}
+
+.help-sec {
+  padding-top: 14pt;
+  break-inside: auto;
+}
+
+.help-sec h2 {
+  font-size: 15pt;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+.help-sec h3 {
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+.help-box,
+.help-fig,
+.help-step {
+  border: 1pt solid #999 !important;
+  background: none !important;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.help-box::before {
+  display: none;
+}
+
+.help-cols,
+.help-steps {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  gap: 8pt;
+}
+
+.help-steps {
+  grid-template-columns: repeat(3, 1fr) !important;
+}
+
+.help-figure-row {
+  display: block;
+}
+
+.help-fig {
+  max-width: 9cm;
+  margin-top: 8pt;
+}
+
+a {
+  color: #000;
+  text-decoration: underline;
+}
+
+/* Pri externých odkazoch vypíšeme aj adresu. */
+a[href^="http"]::after {
+  content: " (" attr(href) ")";
+  font-size: 0.85em;
+}
+
+kbd {
+  border: 0.8pt solid #000;
+}
+
+.help-print-note {
+  display: block !important;
+  margin-top: 18pt;
+  padding-top: 6pt;
+  border-top: 0.8pt solid #999;
+  font-size: 8pt;
+  color: #444 !important;
+}
