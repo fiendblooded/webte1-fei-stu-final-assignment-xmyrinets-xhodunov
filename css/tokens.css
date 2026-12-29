@@ -1,0 +1,98 @@
+/* tokens.css: písma, farby, rozmery a pohyb. Zvyšok CSS používa iba tieto premenné. */
+
+@font-face {
+  font-family: "Archivo";
+  src: url("../fonts/archivo-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Archivo";
+  src: url("../fonts/archivo-latin-ext.woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("../fonts/jbmono-latin.woff2") format("woff2");
+  font-weight: 400 800;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("../fonts/jbmono-latin-ext.woff2") format("woff2");
+  font-weight: 400 800;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113;
+}
+
+:root {
+  /* Plochy: biela ako v Mirror's Edge, jemné sivé roviny */
+  --bg: #ffffff;
+  --plane: #f4f4f2;
+  --plane-2: #ebebe8;
+  --line: #e3e3df;
+  --line-strong: #cfcfca;
+
+  /* Text */
+  --ink: #111214;
+  --ink-2: #4a4d52;
+  --muted: #8a8d92;
+
+  /* Akcenty: červená je značka, modrá a žltá iba pre kategórie a stavy */
+  --red: #e4262c;
+  --red-deep: #b51d22;
+  --red-tint: #fdecec;
+  --blue: #1f6bff;
+  --blue-deep: #1650c4;
+  --blue-tint: #e9f0ff;
+  --yellow: #ffc21a;
+  --yellow-deep: #d99c00;
+  --yellow-tint: #fff6d9;
+  --green: #12a150;
+  --green-deep: #0b7a3b;
+  --green-tint: #e7f7ee;
+
+  /* Zápalka */
+  --stick: #1b1c1f;
+  --stick-hi: #3a3c41;
+  --head: var(--red);
+
+  /* Písmo */
+  --font: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --wide: 125%;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: clamp(1.5rem, 1.1rem + 1.6vw, 2.1rem);
+  --fs-hero: clamp(2.4rem, 1.4rem + 4.4vw, 4.4rem);
+
+  /* Rozmery */
+  --gap: 1rem;
+  --pad: clamp(1rem, 0.6rem + 1.6vw, 1.75rem);
+  --radius: 2px;
+  --topbar-h: 3.75rem;
+  --press: 4px;          /* hĺbka "3D" tlačidiel v štýle Duolinga */
+
+  /* Pohyb */
+  --ease: cubic-bezier(0.2, 0.7, 0.1, 1);
+  --t-fast: 120ms;
+  --t: 200ms;
+  --t-slow: 420ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --t-fast: 0ms;
+    --t: 0ms;
+    --t-slow: 0ms;
+  }
+}
